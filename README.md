@@ -16,7 +16,8 @@ I’m consistently building foundational knowledge and experiences in IT with a 
 
 <h2>🕵️ Cybersecurity Projects:</h2>
 
-  - [File Integrity Monitoring Lab with PowerShell)](https://github.com/JosephMinton/File-Integrity-Monitoring) 🔐 Developed a file integrity monitoring tool using PowerShell and SHA-512 hashing to identify unauthorized file modifications, additions, and deletions.
+  - [Tenable Nessus Vulnerability Lab](https://github.com/JosephMinton/Nessus-Vulnerability/blob/main/README.md) 📡 Vulnerability management workflow using Tenable Nessus to assess a Windows endpoint, identify security exposures, remediate. 
+  - [File Integrity Monitoring Lab with PowerShell](https://github.com/JosephMinton/File-Integrity-Monitoring) 🔐 Developed a file integrity monitoring tool using PowerShell and SHA-512 hashing to identify unauthorized file modifications, additions, and deletions.
 
 <h2>📜 Certifications:</h2>
 
